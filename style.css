@@ -78,6 +78,7 @@ header{
 .hero_banner{
     display: flex;
     align-items: center;
+    background: paleturquoise;
 }
 
 /* text-grid start */
@@ -88,9 +89,10 @@ header{
     padding-left: 4rem;
     padding-right: 4rem;
     padding-top: 10rem;
+    background: red;
 }
 h1{
-    grid-area: 1/4/2/3;
+    grid-area: 1/4/2/5;
     font-size: clamp(3rem, 5.9vw, 15rem);
     text-wrap: nowrap;
     height: 700px;
@@ -105,7 +107,8 @@ h1 span{
     flex: 1;
     display: flex;
     justify-content: center;
-    height: 50rem;
+    
+    background: orange;
     
 }
 .hero_banner .img img{

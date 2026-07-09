@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.hero_banner{
+    display: flex;
+    
+    justify-content: space-between;
+}
+
+.text_grid{
+    
+    flex: 1.5;
+    
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(12,1fr);
+}
+.text_grid h1{
+    grid-area: 1/5/2/12;
+    font-size: 120px;
+    text-wrap: nowrap;
+    
+}
+.text_grid h1 span{
+    display: block;
+}
+.img{
+    flex: 1;
+    
+    display: flex;
+    align-items: center;
+}
+img{
+    
+    height: 400px;
+    object-fit: cover;
+    width: 400px;
+}
