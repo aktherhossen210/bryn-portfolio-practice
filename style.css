@@ -37,7 +37,7 @@ header{
     40%{background: rgb(227, 232, 236);}
     60%{background: rgb(146, 209, 188);}
     80%{background: rgb(234, 211, 165);}
-    100%{background: lavenderblush;}
+    100%{background: lightblue;}
 }
 .navigation{
     display: flex;
@@ -47,7 +47,7 @@ header{
 .logo{
     
     font-size: clamp(4rem, 3.3vw, 9rem);
-    padding-left: 19rem;
+    padding-left: 8rem;
     transform: skew(-25deg);
 }
 .logo:hover{
@@ -62,7 +62,7 @@ header{
     font-family: var(--font-body);
 }
 .navbar_right li a, .copy_email{
-    font-size: clamp(2.5rem,2.5vw,4.5rem);
+    font-size: clamp(0.8rem, 1vw, 1.8rem);
 }
 .copy_email{
     text-wrap: nowrap;
@@ -96,7 +96,7 @@ h1{
     height: 700px;
     font-family: var(--font-heading);
 }
-H1 span{
+h1 span{
     display: block;
 }
 /* text-grid end */
@@ -105,8 +105,8 @@ H1 span{
     flex: 1;
     display: flex;
     justify-content: center;
-    height: 90rem;
-    padding-bottom: 10rem;
+    height: 50rem;
+    
 }
 .hero_banner .img img{
     max-width: 100%;
@@ -141,7 +141,7 @@ H1 span{
     margin-bottom: 10rem;
 }
 .btn{
-    font-size: clamp(2.5rem,2.5vw,4.5rem);
+    font-size: clamp(0.8rem,1.5vw, 1.8rem);
     padding: 1rem 4rem;
     border-radius: 2rem;
     margin-right: 3rem;
@@ -169,7 +169,7 @@ H1 span{
     display: flex;
 }
 .ticker{
-    padding: 20rem 2rem;
+    padding: 10rem 2rem;
     display: flex;
     gap: 15rem;
     flex-shrink: 0;
@@ -179,7 +179,7 @@ H1 span{
 
 .ticker span{
     display: inline-block;
-    font-size: clamp(4rem,4vw,10rem);
+    font-size: clamp(3rem,4vw,8rem);
     text-wrap: nowrap;
     
 }
