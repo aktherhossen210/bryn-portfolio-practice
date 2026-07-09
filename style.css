@@ -1,0 +1,203 @@
+/* --Base-- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    font-size: 3rem;
+}
+
+:root{
+    /* --TYPOGRAPHY-- */
+    --font-heading: 'Bricolage Grotesque', sans-serif;
+     --font-body: 'Open Sans', sans-serif;
+}
+
+/* Utilites */
+a{
+    text-decoration: none;
+}
+ul li{
+    list-style-type: none;
+}
+/* ------------Animation For Header Background------------ */
+
+/* ------------NavBar Section Start ------------------- */
+header{
+    background: #f2eef9;
+    animation: backgroundColor 20s linear infinite;
+}
+@keyframes backgroundColor {
+    0%{background: #67656c;}
+    20%{background: rgb(233, 205, 153);}
+    40%{background: rgb(227, 232, 236);}
+    60%{background: rgb(146, 209, 188);}
+    80%{background: rgb(234, 211, 165);}
+    100%{background: lavenderblush;}
+}
+.navigation{
+    display: flex;
+    padding:4rem 9rem;
+    align-items: center;
+}
+.logo{
+    
+    font-size: clamp(4rem, 3.3vw, 9rem);
+    padding-left: 19rem;
+    transform: skew(-25deg);
+}
+.logo:hover{
+    transform: skew(0deg);
+}
+.navbar_right{
+    flex: 1.5;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 7rem;
+    font-family: var(--font-body);
+}
+.navbar_right li a, .copy_email{
+    font-size: clamp(2.5rem,2.5vw,4.5rem);
+}
+.copy_email{
+    text-wrap: nowrap;
+    border:none;
+    background: rgb(190, 132, 39);
+    padding:2rem 4rem;
+    border-radius: 2rem;
+    font-family: var(--font-body);
+}
+
+
+/* ---------------hero banner start -------------------------*/
+.hero_banner{
+    display: flex;
+    align-items: center;
+}
+
+/* text-grid start */
+.text_grid{
+    flex: 1.5;
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-top: 10rem;
+}
+h1{
+    grid-area: 1/4/2/3;
+    font-size: clamp(3rem, 5.9vw, 15rem);
+    text-wrap: nowrap;
+    height: 700px;
+    font-family: var(--font-heading);
+}
+H1 span{
+    display: block;
+}
+/* text-grid end */
+
+.hero_banner .img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    height: 90rem;
+    padding-bottom: 10rem;
+}
+.hero_banner .img img{
+    max-width: 100%;
+}
+/* ---------------hero- banner section end---------- */
+
+/* _------Desc about me start here------------- */
+.desc_about_me{
+    margin-top: 20rem;
+    max-width: 100%;
+    padding-left: 6rem;
+    padding-right: 6rem;
+}
+
+.grid_12_column{
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    gap: 6rem;
+}
+.text_large_area{
+    grid-area: 1/4/2/10;
+}
+.text_large{
+    font-family: var(--font-body);
+    font-size: clamp(2rem,3vw,5rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    letter-spacing: 0.4rem;
+}
+.btns{
+    margin-top: 4rem;
+    margin-bottom: 10rem;
+}
+.btn{
+    font-size: clamp(2.5rem,2.5vw,4.5rem);
+    padding: 1rem 4rem;
+    border-radius: 2rem;
+    margin-right: 3rem;
+    font-family: var(--font-body);
+}
+.primary{
+    border:none;
+    background: rgb(190, 132, 39);
+    font-weight: 700;
+}
+.secondary{
+    background: #111;
+    color: rgb(190,132,39);
+    font-weight: 900;
+}
+
+/* ----------desc about me---------- */
+
+/* --------------------TICKER--------------START----------- */
+.ticker_wrap{
+    width: 100%;
+    overflow: hidden;
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    display: flex;
+}
+.ticker{
+    padding: 20rem 2rem;
+    display: flex;
+    gap: 15rem;
+    flex-shrink: 0;
+    width: max-content;
+    animation: scroll-left 20s linear infinite;
+}
+
+.ticker span{
+    display: inline-block;
+    font-size: clamp(4rem,4vw,10rem);
+    text-wrap: nowrap;
+    
+}
+.one{
+    font-family: var(--font-body);
+    color: rgb(218, 154, 15);
+    font-weight: 900;
+}
+.two{
+    font-family: var(--font-heading);
+    font-weight: lighter;
+}
+
+@keyframes scroll-left{
+    from{
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
